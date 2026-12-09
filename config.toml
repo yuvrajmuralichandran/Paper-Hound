@@ -1,0 +1,26 @@
+# arXiv keyword tracker configuration
+
+# Page title shown on the site and in the RSS feed
+title = "J-PAS papers on arXiv"
+
+# Keywords / phrases. Matched case-insensitively as literal strings
+# against the fields listed in `fields` (whitespace is normalised).
+keywords = ["J-PAS"]
+
+# Fields to match: any of "title", "abstract", "comment"
+fields = ["title", "abstract"]
+
+# A paper qualifies if ANY of its categories (primary or cross-list)
+# starts with one of these prefixes.
+category_prefixes = ["astro-ph"]
+
+# Daily runs look back this many days of submissions (overlap is
+# deduplicated, so a generous window guards against missed runs).
+lookback_days = 14
+
+# If data/papers.json is empty, fetch the full history once.
+backfill_on_first_run = true
+
+# Public URL of the GitHub Pages site (used in the RSS feed links).
+# Example: "https://yuvrajmuralichandran.github.io/arxiv-jpas-tracker/"
+site_url = ""
