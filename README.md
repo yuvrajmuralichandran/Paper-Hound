@@ -7,18 +7,6 @@ Checks arXiv once a day for new astro-ph papers whose title or abstract contains
 - `docs/feed.xml`: RSS feed (subscribe to get updates)
 - `data/papers.json`: the stored records (metadata and abstracts)
 
-It runs on GitHub Actions and uses only the Python standard library.
-
-## Setup
-
-1. Create a new GitHub repository (e.g. `arxiv-jpas-tracker`), upload these files, and push.
-2. **Settings → Actions → General → Workflow permissions**: select *Read and write permissions*.
-3. **Actions → Daily arXiv check → Run workflow**. The first run fetches the full J-PAS history, and after that the job runs every day at 02:17 UTC.
-4. **Settings → Pages**: source *Deploy from a branch*, branch `main`, folder `/docs`.
-5. Put the Pages URL into `site_url` in `config.toml`. The RSS feed uses it for its links.
-
-Share the Pages URL or the RSS feed. To get an email for each update, *Watch → Custom* does not cover commits, so subscribe to the RSS feed or use a feed-to-email service.
-
 ## Configuration (`config.toml`)
 
 | key | meaning |
