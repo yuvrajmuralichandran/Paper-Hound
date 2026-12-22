@@ -167,14 +167,21 @@ def fetch_all(cfg: dict, since: dt.datetime | None) -> list[dict]:
 
 # ---------------------------------------------------------------- filter
 def matches(cfg: dict, p: dict) -> list[str]:
-    """Strict local re-check: literal, case-insensitive keyword match
+    """Strict local re-check: whole-word, case-insensitive keyword match
     (arXiv's own search tokenises phrases and is looser)."""
     if not any(
         c.startswith(pref) for c in p["categories"] for pref in cfg["category_prefixes"]
     ):
         return []
     hay = " ".join(norm(p.get(f, "")) for f in cfg["fields"]).lower()
-    return [kw for kw in cfg["keywords"] if norm(kw).lower() in hay]
+    return [kw for kw in cfg["keywords"] if word_match(kw, hay)]
+
+
+def word_match(kw: str, hay: str) -> bool:
+    """Whole-word, case-insensitive: "JPAS" matches "JPAS data" but not
+    "miniJPAS"."""
+    pat = r"(?<![a-z0-9])" + re.escape(norm(kw).lower()) + r"(?![a-z0-9])"
+    return re.search(pat, hay) is not None
 
 
 # ---------------------------------------------------------------- render
@@ -371,10 +378,11 @@ def main() -> None:
 
     if not args.render_only:
         initial = not store["papers"]
+        full = args.backfill or (cfg.get("backfill_on_first_run", True) and initial)
         if args.fixture:
+            full = args.backfill
             _, entries = parse_feed(Path(args.fixture).read_bytes())
         else:
-            full = args.backfill or (cfg.get("backfill_on_first_run", True) and initial)
             since = None if full else now - dt.timedelta(days=int(cfg.get("lookback_days", 14)))
             entries = fetch_all(cfg, since)
 
@@ -387,8 +395,9 @@ def main() -> None:
             p["matched"] = kws
             old = store["papers"].get(p["id"])
             if old is None:
-                # history fetch on an empty list: date = submission date
-                p["first_seen"] = date_of(p) if initial else now.strftime("%Y-%m-%d")
+                # history fetch: date = submission date, so old papers
+                # found by a backfill don't show up as "new"
+                p["first_seen"] = date_of(p) if (full or initial) else now.strftime("%Y-%m-%d")
                 added += 1
             else:
                 p["first_seen"] = old.get("first_seen", now.strftime("%Y-%m-%d"))
