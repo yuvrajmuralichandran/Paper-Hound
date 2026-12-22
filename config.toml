@@ -3,9 +3,9 @@
 # Page title shown on the site and in the RSS feed
 title = "J-PAS papers on arXiv"
 
-# Keywords / phrases. Matched case-insensitively as literal strings
-# against the fields listed in `fields` (whitespace is normalised).
-keywords = ["J-PAS"]
+# Keywords / phrases. Matched case-insensitively as whole words
+# against the fields listed in `fields` ("JPAS" does not match "miniJPAS").
+keywords = ["J-PAS", "JPAS"]
 
 # Fields to match: any of "title", "abstract", "comment"
 fields = ["title", "abstract"]
