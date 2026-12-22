@@ -2,7 +2,7 @@
 
 Keywords: `J-PAS` · fields: title, abstract · categories: astro-ph*
 
-78 papers · last updated 2026-12-22 08:05 UTC
+78 papers · last updated 2026-12-22 11:39 UTC
 
 
 ## December 2026

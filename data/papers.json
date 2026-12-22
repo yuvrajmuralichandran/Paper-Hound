@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-22 08:05",
+ "last_run": "2026-12-22 11:39",
  "papers": {
   "1108.2657": {
    "abstract": "We show that a large-area imaging survey using narrow-band filters could detect quasars in sufficiently high number densities, and with more than sufficient accuracy in their photometric redshifts, to turn them into suitable tracers of large-scale structure. If a narrow-band optical survey can detect objects as faint as i=23, it could reach volumetric number densities as high as 10^{-4} h^3 Mpc^{-3} (comoving) at z~1.5 . Such a catalog would lead to precision measurements of the power spectrum up to z~3-4. We also show that it is possible to employ quasars to measure baryon acoustic oscillations at high redshifts, where the uncertainties from redshift distortions and nonlinearities are much smaller than at z<1. As a concrete example we study the future impact of J-PAS, which is a narrow-band imaging survey in the optical over 1/5 of the unobscured sky with 42 filters of ~100 A full-width at half-maximum. We show that J-PAS will be able to take advantage of the broad emission lines of quasars to deliver excellent photometric redshifts, σ_{z}~0.002(1+z), for millions of objects.",
@@ -19,7 +19,7 @@
    ],
    "comment": "Matches version published in MNRAS (2012)",
    "doi": "10.1111/j.1365-2966.2012.21115.x",
-   "first_seen": "2026-12-22",
+   "first_seen": "2011-08-12",
    "id": "1108.2657",
    "journal_ref": "",
    "matched": [
@@ -65,7 +65,7 @@
    ],
    "comment": "11 pages and 9 figures",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2013-01-17",
    "id": "1301.4175",
    "journal_ref": "",
    "matched": [
@@ -98,7 +98,7 @@
    ],
    "comment": "20 pages, 12 tables and 26 figures. Version accepted by MNRAS, with results slightly different from previous one",
    "doi": "10.1093/mnras/stu1611",
-   "first_seen": "2026-12-22",
+   "first_seen": "2013-12-19",
    "id": "1312.5706",
    "journal_ref": "MNRAS 444:2313 (2014)",
    "matched": [
@@ -271,7 +271,7 @@
    ],
    "comment": "215 pages, 70 figures. J-PAS \"Red Book\", containing a description of the technical aspects of the Survey and its main scientific goals",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2014-03-20",
    "id": "1403.5237",
    "journal_ref": "",
    "matched": [
@@ -296,7 +296,7 @@
    ],
    "comment": "12 pages, 12 figures, submitted to MNRAS 2014 July 10, accepted 2015 July 15",
    "doi": "10.1093/mnras/stv1612",
-   "first_seen": "2026-12-22",
+   "first_seen": "2015-07-16",
    "id": "1507.04750",
    "journal_ref": "",
    "matched": [
@@ -339,7 +339,7 @@
    ],
    "comment": "16 pages, 15 figures, accepted for publication in MNRAS",
    "doi": "10.1093/mnras/stv2988",
-   "first_seen": "2026-12-22",
+   "first_seen": "2016-01-04",
    "id": "1601.00656",
    "journal_ref": "",
    "matched": [
@@ -363,7 +363,7 @@
    ],
    "comment": "v2: small improvements to the text; matches accepted version. 13 pages, 8 figures",
    "doi": "10.1093/mnras/stw2072",
-   "first_seen": "2026-12-22",
+   "first_seen": "2016-05-24",
    "id": "1605.07548",
    "journal_ref": "MNRAS 463, 1666-1677 (2016)",
    "matched": [
@@ -421,7 +421,7 @@
    ],
    "comment": "Accepted for publication in Astronomy and Astrophysics. 25 pages, 20 figures, 7 tables",
    "doi": "10.1051/0004-6361/201629517",
-   "first_seen": "2026-12-22",
+   "first_seen": "2016-11-28",
    "id": "1611.09231",
    "journal_ref": "A&A 599, A62 (2017)",
    "matched": [
@@ -457,7 +457,7 @@
    ],
    "comment": "8 pages, 2 figures, proceedings of the SF2A conference, Lyon, 2016",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2016-11-28",
    "id": "1611.09388",
    "journal_ref": "",
    "matched": [
@@ -523,7 +523,7 @@
    ],
    "comment": "21 pages, 21 figures, 5 tables. Photo-z Catalogues Available. Accepted for publication in MNRAS",
    "doi": "10.1093/mnras/stx1243",
-   "first_seen": "2026-12-22",
+   "first_seen": "2017-05-05",
    "id": "1705.02265",
    "journal_ref": "Monthly Notices of the Royal Astronomical Society, Volume 470, Issue 1, p.95-113. 08/2017",
    "matched": [
@@ -561,7 +561,7 @@
    ],
    "comment": "26 pages, 15 figures. Accepted for publication in MNRAS",
    "doi": "10.1093/mnras/stx1758",
-   "first_seen": "2026-12-22",
+   "first_seen": "2017-07-11",
    "id": "1707.03461",
    "journal_ref": "MNRAS 471 (2017) 4722",
    "matched": [
@@ -584,7 +584,7 @@
    ],
    "comment": "9 pages, 8 figures; major revision: improved analysis and BOSS mocks. Version accepted for publication in MNRAS",
    "doi": "10.1093/mnras/stz1557",
-   "first_seen": "2026-12-22",
+   "first_seen": "2018-08-31",
    "id": "1808.10695",
    "journal_ref": "MNRAS 487, 3419-3426 (2019)",
    "matched": [
@@ -622,7 +622,7 @@
    ],
    "comment": "11 pages, 8 figures, 10 tables. Accepted by MNRAS",
    "doi": "10.1093/mnras/stz1675",
-   "first_seen": "2026-12-22",
+   "first_seen": "2019-01-08",
    "id": "1901.02540",
    "journal_ref": "MNRAS 488, 78-88 (2019)",
    "matched": [
@@ -667,7 +667,7 @@
    ],
    "comment": "Accepted in A&A",
    "doi": "10.1051/0004-6361/201935256",
-   "first_seen": "2026-12-22",
+   "first_seen": "2019-05-08",
    "id": "1905.03139",
    "journal_ref": "A&A 627, A29 (2019)",
    "matched": [
@@ -714,7 +714,7 @@
    ],
    "comment": "Submitted to Astronomy and Astrophysics. 14 figures, 5 tables. Comments are welcome. Extra information about the photometry update can be found at www.j-plus.es/datareleases/dr1_swdl_calibration",
    "doi": "10.1051/0004-6361/201936405",
-   "first_seen": "2026-12-22",
+   "first_seen": "2019-07-30",
    "id": "1907.12939",
    "journal_ref": "A&A 631, A119 (2019)",
    "matched": [
@@ -755,7 +755,7 @@
    ],
    "comment": "",
    "doi": "10.1093/mnras/staa367",
-   "first_seen": "2026-12-22",
+   "first_seen": "2019-10-07",
    "id": "1910.02694",
    "journal_ref": "MNRAS 493 (2020) 3616-3631",
    "matched": [
@@ -778,7 +778,7 @@
    ],
    "comment": "9 pages, 11 figures, 3 tables; accepted to MNRAS",
    "doi": "10.1093/mnras/staa1786",
-   "first_seen": "2026-12-22",
+   "first_seen": "2019-11-12",
    "id": "1911.04891",
    "journal_ref": "",
    "matched": [
@@ -804,7 +804,7 @@
    ],
    "comment": "9 pages, 10 figures, 2 tables. Accepted by MNRAS",
    "doi": "10.1093/mnras/stab030",
-   "first_seen": "2026-12-22",
+   "first_seen": "2020-02-19",
    "id": "2002.08278",
    "journal_ref": "",
    "matched": [
@@ -996,7 +996,7 @@
    ],
    "comment": "The miniJPAS data and associated value added catalogues are publicly accessible via this url: http://archive.cefca.es/catalogues/minijpas-pdr201912",
    "doi": "10.1051/0004-6361/202038841",
-   "first_seen": "2026-12-22",
+   "first_seen": "2020-07-03",
    "id": "2007.01910",
    "journal_ref": "A&A 653, A31 (2021)",
    "matched": [
@@ -1019,7 +1019,7 @@
    ],
    "comment": "https://www.ucm.es/iparcos/faro",
    "doi": "10.1088/1475-7516/2021/01/021",
-   "first_seen": "2026-12-22",
+   "first_seen": "2020-07-10",
    "id": "2007.05360",
    "journal_ref": "",
    "matched": [
@@ -1075,7 +1075,7 @@
    ],
    "comment": "19 pages, 17 figures. New Appendices E & F and improved discussion. VAC available at https://j-pas.org/datareleases . Trained models available at https://github.com/J-PAS-collaboration/StarGalClass-MachineLearning . Abstract abridged to meet arXiv requirements. Version accepted for publication in A&A",
    "doi": "10.1051/0004-6361/202038986",
-   "first_seen": "2026-12-22",
+   "first_seen": "2020-07-15",
    "id": "2007.07622",
    "journal_ref": "A&A 645, A87 (2021)",
    "matched": [
@@ -1126,7 +1126,7 @@
    ],
    "comment": "19 pages, 14 figures, Accepted to A&A",
    "doi": "10.1051/0004-6361/202039146",
-   "first_seen": "2026-12-22",
+   "first_seen": "2020-08-10",
    "id": "2008.04287",
    "journal_ref": "A&A 647, A158 (2021)",
    "matched": [
@@ -1154,7 +1154,7 @@
    ],
    "comment": "Accepted for publication by ApJ",
    "doi": "10.3847/1538-4357/ac158b",
-   "first_seen": "2026-12-22",
+   "first_seen": "2020-12-12",
    "id": "2012.06795",
    "journal_ref": "",
    "matched": [
@@ -1199,7 +1199,7 @@
    ],
    "comment": "34 pages, 9 figures, 14 tables",
    "doi": "10.1088/1475-7516/2021/09/033",
-   "first_seen": "2026-12-22",
+   "first_seen": "2021-02-12",
    "id": "2102.06417",
    "journal_ref": "JCAP 2109 (2021) 033",
    "matched": [
@@ -1262,7 +1262,7 @@
    ],
    "comment": "27 pages, 23 figures, 3 tables, accepted for publication in Astronomy & Astrophysics",
    "doi": "10.1051/0004-6361/202039849",
-   "first_seen": "2026-12-22",
+   "first_seen": "2021-02-25",
    "id": "2102.13121",
    "journal_ref": "A&A 649, A79 (2021)",
    "matched": [
@@ -1307,7 +1307,7 @@
    ],
    "comment": "34 pages, 17 figures, added some clarifications and discussions, matches published version",
    "doi": "10.1088/1475-7516/2021/07/022",
-   "first_seen": "2026-12-22",
+   "first_seen": "2021-03-02",
    "id": "2103.01571",
    "journal_ref": "JCAP 2107 (2021) 022",
    "matched": [
@@ -1330,7 +1330,7 @@
    ],
    "comment": "10 pages, 10 figures, 2 tables; accepted for publication in A&A",
    "doi": "10.1051/0004-6361/202039169",
-   "first_seen": "2026-12-22",
+   "first_seen": "2021-03-11",
    "id": "2103.06619",
    "journal_ref": "A&A 649, A108 (2021)",
    "matched": [
@@ -1386,7 +1386,7 @@
    ],
    "comment": "25 pages, 32 figures, 5 tables, accepted for publication in A&A",
    "doi": "10.1051/0004-6361/202141236",
-   "first_seen": "2026-12-22",
+   "first_seen": "2021-08-06",
    "id": "2108.03271",
    "journal_ref": "A&A 654, A101 (2021)",
    "matched": [
@@ -1437,7 +1437,7 @@
    ],
    "comment": "16 pages, 10 figures, accepted by A&A",
    "doi": "10.1051/0004-6361/202142567",
-   "first_seen": "2026-12-22",
+   "first_seen": "2021-11-01",
    "id": "2111.01180",
    "journal_ref": "A&A 660, A95 (2022)",
    "matched": [
@@ -1461,7 +1461,7 @@
    ],
    "comment": "19 pages, 4 figures, 3 tables",
    "doi": "10.1140/epjc/s10052-022-10784-1",
-   "first_seen": "2026-12-22",
+   "first_seen": "2021-12-31",
    "id": "2112.15249",
    "journal_ref": "",
    "matched": [
@@ -1507,7 +1507,7 @@
    ],
    "comment": "Submitted to Astronomy and Astrophyscis. 12 pages, 9 figures, 4 tables. Comments are welcome",
    "doi": "10.1051/0004-6361/202243584",
-   "first_seen": "2026-12-22",
+   "first_seen": "2022-03-20",
    "id": "2203.10615",
    "journal_ref": "A&A 665, A151 (2022)",
    "matched": [
@@ -1559,7 +1559,7 @@
    ],
    "comment": "22 pages, 19 figures",
    "doi": "10.1051/0004-6361/202142812",
-   "first_seen": "2026-12-22",
+   "first_seen": "2022-04-04",
    "id": "2204.01698",
    "journal_ref": "A&A 661, A99 (2022)",
    "matched": [
@@ -1614,7 +1614,7 @@
    ],
    "comment": "Five figures and two tables (Accepted in Astronomy and Astrophysics)",
    "doi": "10.1051/0004-6361/202244711",
-   "first_seen": "2026-12-22",
+   "first_seen": "2022-07-01",
    "id": "2207.00196",
    "journal_ref": "A&A 668, A148 (2022)",
    "matched": [
@@ -1670,7 +1670,7 @@
    ],
    "comment": "21 pages, 20 figures, accepted for publication in Astronomy & Astrophysics",
    "doi": "10.1051/0004-6361/202244030",
-   "first_seen": "2026-12-22",
+   "first_seen": "2022-07-12",
    "id": "2207.05770",
    "journal_ref": "",
    "matched": [
@@ -1727,7 +1727,7 @@
    ],
    "comment": "24 pages, 17 figures, 4 tables, accepted in Astronomy & Astrophysics",
    "doi": "10.1051/0004-6361/202243245",
-   "first_seen": "2026-12-22",
+   "first_seen": "2022-07-20",
    "id": "2207.10101",
    "journal_ref": "A&A 666, A160 (2022)",
    "matched": [
@@ -1749,7 +1749,7 @@
    ],
    "comment": "4 pages, 2 figures, to be published in Proc. ADASS XXXI (2021)",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2022-08-10",
    "id": "2208.05272",
    "journal_ref": "",
    "matched": [
@@ -1795,7 +1795,7 @@
    ],
    "comment": "Accepted in A&A",
    "doi": "10.1051/0004-6361/202243895",
-   "first_seen": "2026-12-22",
+   "first_seen": "2022-08-19",
    "id": "2208.09377",
    "journal_ref": "A&A 666, A147 (2022)",
    "matched": [
@@ -1849,7 +1849,7 @@
    ],
    "comment": "20 pages, 24 figures",
    "doi": "10.1051/0004-6361/202243881",
-   "first_seen": "2026-12-22",
+   "first_seen": "2022-09-02",
    "id": "2209.01040",
    "journal_ref": "A&A 668, A8 (2022)",
    "matched": [
@@ -1903,7 +1903,7 @@
    ],
    "comment": "16 pages, 16 figures, 3 tables, accepted by MNRAS",
    "doi": "10.1093/mnras/stac3155",
-   "first_seen": "2026-12-22",
+   "first_seen": "2022-10-31",
    "id": "2210.17133",
    "journal_ref": "",
    "matched": [
@@ -1933,7 +1933,7 @@
    ],
    "comment": "Accepted for publication in MNRAS",
    "doi": "10.1093/mnras/stac3382",
-   "first_seen": "2026-12-22",
+   "first_seen": "2022-11-16",
    "id": "2211.08852",
    "journal_ref": "",
    "matched": [
@@ -2014,7 +2014,7 @@
    ],
    "comment": "Global Observatory Control System GOCS",
    "doi": "10.1117/12.2626105",
-   "first_seen": "2026-12-22",
+   "first_seen": "2022-11-23",
    "id": "2211.13214",
    "journal_ref": "Proceedings Volume 12186, Observatory Operations: Strategies, Processes, and Systems IX; 121860Y (2022)",
    "matched": [
@@ -2067,7 +2067,7 @@
    ],
    "comment": "16 pages, 25 figures, accepted for publication in Astronomy and Astrophysics",
    "doi": "10.1051/0004-6361/202244759",
-   "first_seen": "2026-12-22",
+   "first_seen": "2023-01-23",
    "id": "2301.09623",
    "journal_ref": "A&A 671, A71 (2023)",
    "matched": [
@@ -2115,7 +2115,7 @@
    ],
    "comment": "16 pages, 15 figures, published by MNRAS",
    "doi": "10.1093/mnras/stac2836",
-   "first_seen": "2026-12-22",
+   "first_seen": "2023-03-01",
    "id": "2303.00489",
    "journal_ref": "Monthly Notices of the Royal Astronomical Society, 2023, 520, 3494-3509",
    "matched": [
@@ -2168,7 +2168,7 @@
    ],
    "comment": "",
    "doi": "10.1051/0004-6361/202245750",
-   "first_seen": "2026-12-22",
+   "first_seen": "2023-03-22",
    "id": "2303.12684",
    "journal_ref": "A&A 673, A103 (2023)",
    "matched": [
@@ -2223,7 +2223,7 @@
    ],
    "comment": "15 pages, 12 figures, 3 tables, submitted to A&A",
    "doi": "10.1051/0004-6361/202245323",
-   "first_seen": "2026-12-22",
+   "first_seen": "2023-07-12",
    "id": "2307.06412",
    "journal_ref": "A&A 678, A145 (2023)",
    "matched": [
@@ -2275,7 +2275,7 @@
    ],
    "comment": "25 pages, 15 figures, Accepted for publication in A&A",
    "doi": "10.1051/0004-6361/202347463",
-   "first_seen": "2026-12-22",
+   "first_seen": "2023-07-14",
    "id": "2307.10215",
    "journal_ref": "A&A 680, A14 (2023)",
    "matched": [
@@ -2307,7 +2307,7 @@
    ],
    "comment": "7 pages, 11 pages. Accepted for publication in A&A",
    "doi": "10.1051/0004-6361/202346977",
-   "first_seen": "2026-12-22",
+   "first_seen": "2023-07-25",
    "id": "2307.13629",
    "journal_ref": "A&A 677, A159 (2023)",
    "matched": [
@@ -2334,7 +2334,7 @@
    ],
    "comment": "20 pages, 11 figures, 3 tables. Submitted to Astronomy & Astrophysics Revised version, including links to the White Dwarf catalogue",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2023-08-10",
    "id": "2308.05572",
    "journal_ref": "",
    "matched": [
@@ -2394,7 +2394,7 @@
    ],
    "comment": "15 pages, 16 figures, 1 table. Accepted for publication in A&A",
    "doi": "10.1051/0004-6361/202348513",
-   "first_seen": "2026-12-22",
+   "first_seen": "2023-11-07",
    "id": "2311.04220",
    "journal_ref": "A&A 684, A61 (2024)",
    "matched": [
@@ -2439,7 +2439,7 @@
    ],
    "comment": "15 pages, 11 figures, 5 tables. Submitted to A&A in December 19, 2023",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2023-12-19",
    "id": "2312.12197",
    "journal_ref": "",
    "matched": [
@@ -2487,7 +2487,7 @@
    ],
    "comment": "Submitted to Astronomy and Astrophysics. 29 pages, 23 figures, 4 tables",
    "doi": "10.1051/0004-6361/202450503",
-   "first_seen": "2026-12-22",
+   "first_seen": "2024-04-25",
    "id": "2404.16567",
    "journal_ref": "A&A 691, A221 (2024)",
    "matched": [
@@ -2547,7 +2547,7 @@
    ],
    "comment": "21 pages, 20 figures, Accepted for Publication in A&A",
    "doi": "10.1051/0004-6361/202449287",
-   "first_seen": "2026-12-22",
+   "first_seen": "2024-05-09",
    "id": "2405.06010",
    "journal_ref": "",
    "matched": [
@@ -2590,7 +2590,7 @@
    ],
    "comment": "19 pages, 18 figures, published in A&A",
    "doi": "10.1051/0004-6361/202449998",
-   "first_seen": "2026-12-22",
+   "first_seen": "2024-06-05",
    "id": "2406.03310",
    "journal_ref": "A&A 689, A93 (2024)",
    "matched": [
@@ -2612,7 +2612,7 @@
    ],
    "comment": "PhD Thesis, 252 pages, 106 figures",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2024-10-13",
    "id": "2410.09931",
    "journal_ref": "",
    "matched": [
@@ -2659,7 +2659,7 @@
    ],
    "comment": "",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2025-03-02",
    "id": "2503.00846",
    "journal_ref": "",
    "matched": [
@@ -2711,7 +2711,7 @@
    ],
    "comment": "18 pages, 11 figures, 6 tables; published in ApJ; Forecast code is publicly available at https://github.com/Striker-png/NeutrinoForecast_J-PAS_PFS",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2025-05-07",
    "id": "2505.04275",
    "journal_ref": "ApJ,997,251(2026)",
    "matched": [
@@ -2765,7 +2765,7 @@
    ],
    "comment": "",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2025-07-04",
    "id": "2507.03740",
    "journal_ref": "",
    "matched": [
@@ -2818,7 +2818,7 @@
    ],
    "comment": "6 pages, 5 figures, Revised version of the paper resubmitted to A&A after referee's report",
    "doi": "10.1051/0004-6361/202556659",
-   "first_seen": "2026-12-22",
+   "first_seen": "2025-09-04",
    "id": "2509.04371",
    "journal_ref": "A&A 703, L20 (2025)",
    "matched": [
@@ -2870,7 +2870,7 @@
    ],
    "comment": "20 pages, 13 figures, 5 tables. Accepted for publication in A&A",
    "doi": "10.1051/0004-6361/202555386",
-   "first_seen": "2026-12-22",
+   "first_seen": "2025-09-15",
    "id": "2509.12327",
    "journal_ref": "A&A 704, A52 (2025)",
    "matched": [
@@ -2918,7 +2918,7 @@
    ],
    "comment": "Accepted for publication in A&A. Supplementary data on Zenodo (http://doi.org/10.5281/zenodo.17348653), project source on Gitlab (https://gitlab.com/Sepideh.Esk/psf-j-plus) and archived on Software Heritage (swh:1:dir:fc95ed9ad173de6fa64690e3d71ab041c630f32c; see text for usage). Abstract is summarized to fit arXiv limit",
    "doi": "10.1051/0004-6361/202556547",
-   "first_seen": "2026-12-22",
+   "first_seen": "2025-10-14",
    "id": "2510.12940",
    "journal_ref": "A&A 705, A67 (2026)",
    "matched": [
@@ -2969,7 +2969,7 @@
    ],
    "comment": "30 pages, 7 figures, 3 tables",
    "doi": "10.1088/1475-7516/2026/03/058",
-   "first_seen": "2026-12-22",
+   "first_seen": "2025-10-21",
    "id": "2510.18595",
    "journal_ref": "JCAP03(2026)058",
    "matched": [
@@ -3022,7 +3022,7 @@
    ],
    "comment": "16 pages, 11 Figures. accepted for publication in A&A",
    "doi": "10.1051/0004-6361/202556251",
-   "first_seen": "2026-12-22",
+   "first_seen": "2025-11-12",
    "id": "2511.09081",
    "journal_ref": "A&A 705, A219 (2026)",
    "matched": [
@@ -3073,7 +3073,7 @@
    ],
    "comment": "28 pages; accepted for publication in Galaxies",
    "doi": "10.3390/galaxies14010006",
-   "first_seen": "2026-12-22",
+   "first_seen": "2025-11-25",
    "id": "2511.20524",
    "journal_ref": "Galaxies 2026, 14(1)",
    "matched": [
@@ -3135,7 +3135,7 @@
    ],
    "comment": "Submitted to A&A",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2025-11-26",
    "id": "2511.21822",
    "journal_ref": "",
    "matched": [
@@ -3191,7 +3191,7 @@
    ],
    "comment": "Accepted for publication in A&A",
    "doi": "10.1051/0004-6361/202557358",
-   "first_seen": "2026-12-22",
+   "first_seen": "2025-12-09",
    "id": "2512.08484",
    "journal_ref": "A&A 706, A261 (2026)",
    "matched": [
@@ -3236,7 +3236,7 @@
    ],
    "comment": "19 pages, 8 figures, submitted to the special issue \"Connecting Planetary Nebulae with Their Host Galaxy Stellar Population Properties'' of Frontiers in Astronomy and Space Sciences journal",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-01-08",
    "id": "2601.04533",
    "journal_ref": "",
    "matched": [
@@ -3287,7 +3287,7 @@
    ],
    "comment": "15 pages, 12 figures, accepted for publication in A&A",
    "doi": "10.1051/0004-6361/202556893",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-01-13",
    "id": "2601.08911",
    "journal_ref": "A&A 708, A41 (2026)",
    "matched": [
@@ -3312,7 +3312,7 @@
    ],
    "comment": "Accepted in A&A",
    "doi": "10.1051/0004-6361/202557709",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-02-10",
    "id": "2602.10070",
    "journal_ref": "A&A 707, A268 (2026)",
    "matched": [
@@ -3365,7 +3365,7 @@
    ],
    "comment": "18 pages, 7 figures. To be submitted to ApJ",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-02-14",
    "id": "2602.13902",
    "journal_ref": "",
    "matched": [
@@ -3395,7 +3395,7 @@
    ],
    "comment": "44 pages, 16 figures, 3 tables, accepted for publication by RAA",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-02-25",
    "id": "2602.22004",
    "journal_ref": "",
    "matched": [
@@ -3457,7 +3457,7 @@
    ],
    "comment": "Accepted for publication in A&A. For the underlying data of the figures and tables see Appendix E. Supplementary data on Zenodo (https://doi.org/10.5281/zenodo.17674805), project source on Gitlab (https://gitlab.com/sepideh.esk/alba) and archived on Software Heritage (swh:1:dir:7c203a565ec6ef40d8419dbdf70e8639b78f4b99; see text for usage). Abstract is summarized to fit arXiv limit",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-03-23",
    "id": "2603.22166",
    "journal_ref": "",
    "matched": [
@@ -3519,7 +3519,7 @@
    ],
    "comment": "Accepted for publication in Astronomy & Astrophysics",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-04-01",
    "id": "2604.00661",
    "journal_ref": "",
    "matched": [
@@ -3577,7 +3577,7 @@
    ],
    "comment": "",
    "doi": "10.1051/0004-6361/202662275",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-07-29",
    "id": "2607.26932",
    "journal_ref": "A&A 715, A314 (2026)",
    "matched": [
@@ -3600,7 +3600,7 @@
    ],
    "comment": "The Hidden Beauty of the Galactic Outskirts. Proceeding IAU Symposium 403, 2025",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-07-29",
    "id": "2607.27052",
    "journal_ref": "",
    "matched": [
@@ -3669,7 +3669,7 @@
    ],
    "comment": "",
    "doi": "10.1051/0004-6361/202660467",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-11-02",
    "id": "2611.02965",
    "journal_ref": "A&A 715, A442 (2026)",
    "matched": [
@@ -3703,7 +3703,7 @@
    ],
    "comment": "17 pages, 7 figures",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-11-10",
    "id": "2611.14229",
    "journal_ref": "",
    "matched": [
@@ -3733,7 +3733,7 @@
    ],
    "comment": "15 pages, 14 figures, 4 tables. Accepted for publication in A&A",
    "doi": "",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-12-09",
    "id": "2612.15660",
    "journal_ref": "",
    "matched": [
@@ -3795,7 +3795,7 @@
    ],
    "comment": "Published in the Open Journal of Astrophysics. 22 pages, 15 figures, 3 tables",
    "doi": "10.33232/001c.177102",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-12-11",
    "id": "2612.18935",
    "journal_ref": "",
    "matched": [
@@ -3807,5 +3807,6 @@
    "updated": "2026-12-11T18:05:50Z",
    "version": "v1"
   }
- }
+ },
+ "version": 2
 }
