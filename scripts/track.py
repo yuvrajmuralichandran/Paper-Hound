@@ -231,11 +231,9 @@ def render_md(cfg: dict, papers: list[dict], updated: str) -> str:
 
 def render_html(cfg: dict, papers: list[dict], updated: str) -> str:
     e = html.escape
-    today = dt.date.fromisoformat(updated[:10])
     items = []
     for p in papers:
-        added = p.get("first_seen", "")
-        is_new = bool(added) and (today - dt.date.fromisoformat(added)).days < 7
+        added = p.get("first_seen", "") or date_of(p)
         meta = [f"<code>{e(p['id'])}</code>", e(p["primary_category"]), f"submitted {date_of(p)}"]
         if p.get("journal_ref"):
             meta.append(e(p["journal_ref"]))
@@ -244,10 +242,9 @@ def render_html(cfg: dict, papers: list[dict], updated: str) -> str:
         meta.append(f'<a href="https://arxiv.org/pdf/{e(p["id"])}">pdf</a>')
         search_blob = e(" ".join([p["title"], " ".join(p["authors"]), p["id"]]).lower())
         items.append(
-            f'<li data-s="{search_blob}" data-m="{p["published"][:7]}">'
+            f'<li data-s="{search_blob}" data-m="{p["published"][:7]}" data-f="{e(added)}">'
             f'<a class="t" href="https://arxiv.org/abs/{e(p["id"])}">{e(p["title"])}</a>'
-            + (' <span class="new">new</span>' if is_new else "")
-            + f'<div class="au">{e(authors_short(p, 8))}</div>'
+            f'<div class="au">{e(authors_short(p, 8))}</div>'
             f'<div class="me">{" · ".join(meta)}</div>'
             f'<details><summary>Abstract</summary><p>{e(p["abstract"])}</p></details>'
             "</li>"
@@ -275,18 +272,35 @@ a{{color:var(--ac)}} .t{{font-weight:600;text-decoration:none;color:var(--fg)}} 
 .new{{font-size:.7rem;background:var(--ac);color:var(--bg);border-radius:3px;padding:0 .35rem;vertical-align:middle}}
 details{{font-size:.88rem;margin-top:.3rem}} summary{{cursor:pointer;color:var(--mu)}}
 code{{font-size:.85em}}
+.fresh{{margin-top:1.5rem;padding:0 1rem;border:1px solid var(--ac);border-radius:8px}}
+.fresh h2{{color:var(--ac);border:0;margin:1rem 0 .25rem}}
+.fresh li:last-child{{border-bottom:0}} .none{{color:var(--mu);margin:.25rem 0 1rem}}
 </style></head><body><main>
 <h1>{e(cfg['title'])}</h1>
 <p class="sub">arXiv papers in {e(', '.join(c + '*' for c in cfg['category_prefixes']))} mentioning
 <strong>{e(kw)}</strong> in {e(' or '.join(cfg['fields']))} · {len(papers)} papers ·
-updated {e(updated)} UTC · <a href="feed.xml">RSS</a></p>
+checked daily, list last changed {e(updated)} UTC · <a href="feed.xml">RSS</a></p>
 <input id="q" type="search" placeholder="Filter by title, author or arXiv id">
+<section id="fresh" class="fresh"></section>
 <div id="list"></div>
 <template id="src"><ul>{''.join(items)}</ul></template>
 <script>
+const NEW_DAYS=7, DAY=864e5;
 const all=[...document.getElementById('src').content.querySelectorAll('li')];
-const box=document.getElementById('list');
-function draw(f){{box.textContent='';let m=null,ul=null;
+const now=Date.now();
+const isNew=li=>now-Date.parse(li.dataset.f+'T00:00:00Z')<NEW_DAYS*DAY;
+for(const li of all)if(isNew(li)){{const b=document.createElement('span');
+b.className='new';b.textContent='new';li.querySelector('.t').after(' ',b);}}
+const fresh=all.filter(isNew);
+const fbox=document.getElementById('fresh'), box=document.getElementById('list');
+const since=new Date(now-NEW_DAYS*DAY).toLocaleDateString('en-GB',{{day:'numeric',month:'short',year:'numeric'}});
+function draw(f){{
+fbox.textContent='';
+if(!f){{const h=document.createElement('h2');
+h.textContent=`New in the last ${{NEW_DAYS}} days (since ${{since}}): ${{fresh.length}}`;fbox.append(h);
+if(fresh.length){{const ul=document.createElement('ul');for(const li of fresh)ul.append(li.cloneNode(true));fbox.append(ul);}}
+else{{const p=document.createElement('p');p.className='none';p.textContent='No new papers this week.';fbox.append(p);}}}}
+box.textContent='';let m=null,ul=null;
 for(const li of all){{if(f&&!li.dataset.s.includes(f))continue;
 if(li.dataset.m!==m){{m=li.dataset.m;const h=document.createElement('h2');
 h.textContent=new Date(m+'-01T00:00:00Z').toLocaleDateString('en-GB',{{month:'long',year:'numeric',timeZone:'UTC'}});
@@ -345,11 +359,22 @@ def main() -> None:
     store = load_store()
     now = dt.datetime.now(dt.timezone.utc)
 
+    # v2: "first_seen" of papers found by the initial history fetch is
+    # their submission date, so the page's "new" section only shows
+    # papers that are genuinely recent.
+    migrated = False
+    if store.get("version", 1) < 2:
+        for p in store["papers"].values():
+            p["first_seen"] = min(p.get("first_seen", date_of(p)), date_of(p))
+        store["version"] = 2
+        migrated = bool(store["papers"])
+
     if not args.render_only:
+        initial = not store["papers"]
         if args.fixture:
             _, entries = parse_feed(Path(args.fixture).read_bytes())
         else:
-            full = args.backfill or (cfg.get("backfill_on_first_run", True) and not store["papers"])
+            full = args.backfill or (cfg.get("backfill_on_first_run", True) and initial)
             since = None if full else now - dt.timedelta(days=int(cfg.get("lookback_days", 14)))
             entries = fetch_all(cfg, since)
 
@@ -362,13 +387,14 @@ def main() -> None:
             p["matched"] = kws
             old = store["papers"].get(p["id"])
             if old is None:
-                p["first_seen"] = now.strftime("%Y-%m-%d")
+                # history fetch on an empty list: date = submission date
+                p["first_seen"] = date_of(p) if initial else now.strftime("%Y-%m-%d")
                 added += 1
             else:
                 p["first_seen"] = old.get("first_seen", now.strftime("%Y-%m-%d"))
             store["papers"][p["id"]] = p
         print(f"{added} new paper(s); {len(store['papers'])} total")
-        if json.dumps(store["papers"], sort_keys=True) == before and (ROOT / "PAPERS.md").exists():
+        if not migrated and json.dumps(store["papers"], sort_keys=True) == before and (ROOT / "PAPERS.md").exists():
             print("no changes; outputs left untouched")
             return
         # "last_run" = last time the list changed (keeps git history quiet)
