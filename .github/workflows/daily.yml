@@ -12,7 +12,9 @@ on:
         default: false
 
 permissions:
-  contents: write
+  contents: write   # commit the updated list
+  pages: write      # publish the website
+  id-token: write   # required by actions/deploy-pages
 
 concurrency:
   group: arxiv-tracker
@@ -21,10 +23,13 @@ concurrency:
 jobs:
   track:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -36,15 +41,34 @@ jobs:
             python scripts/track.py
           fi
 
-      - name: Commit changes
+      - name: Commit changes (or keep-alive after 50 quiet days)
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data PAPERS.md docs
-          if git diff --cached --quiet; then
-            echo "No new papers."
-          else
+          if ! git diff --cached --quiet; then
             n=$(python -c "import json;print(len(json.load(open('data/papers.json'))['papers']))")
             git commit -m "arXiv update $(date -u +%F): $n papers"
             git push
+          else
+            echo "No new papers."
+            # GitHub disables scheduled workflows in public repos after
+            # 60 days without activity; commit a heartbeat before that.
+            age_days=$(( ( $(date +%s) - $(git log -1 --format=%ct) ) / 86400 ))
+            echo "Last commit was $age_days days ago."
+            if [ "$age_days" -ge 50 ]; then
+              date -u +"%F %H:%M UTC" > data/last_check.txt
+              git add data/last_check.txt
+              git commit -m "keep-alive: no new papers for $age_days days"
+              git push
+            fi
           fi
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+      - id: deploy
+        uses: actions/deploy-pages@v5
