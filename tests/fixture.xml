@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <entry>
+    <id>http://arxiv.org/abs/2612.01234v2</id>
+    <updated>2026-12-05T10:00:00Z</updated>
+    <published>2026-12-03T18:00:00Z</published>
+    <title>Cosmic voids in the
+      J-PAS footprint</title>
+    <summary>We identify voids using photometric redshifts from the J-PAS survey.</summary>
+    <author><name>A. Author</name></author><author><name>B. Author</name></author>
+    <arxiv:comment>12 pages</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.CO"/>
+    <category term="astro-ph.CO"/><category term="astro-ph.GA"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.05555v1</id>
+    <updated>2026-11-20T10:00:00Z</updated>
+    <published>2026-11-20T10:00:00Z</published>
+    <title>Machine learning photo-z</title>
+    <summary>Applied to j-pas narrow-band data.</summary>
+    <author><name>C. Author</name></author>
+    <arxiv:journal_ref>A&amp;A 700, A1 (2026)</arxiv:journal_ref>
+    <arxiv:doi>10.1051/0004-6361/000000</arxiv:doi>
+    <arxiv:primary_category term="cs.LG"/>
+    <category term="cs.LG"/><category term="astro-ph.IM"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.06666v1</id>
+    <updated>2026-11-21T10:00:00Z</updated>
+    <published>2026-11-21T10:00:00Z</published>
+    <title>Not astro: J-PAS mention</title>
+    <summary>Uses J-PAS.</summary>
+    <author><name>D. Author</name></author>
+    <arxiv:primary_category term="cs.CV"/>
+    <category term="cs.CV"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.07777v1</id>
+    <updated>2026-11-22T10:00:00Z</updated>
+    <published>2026-11-22T10:00:00Z</published>
+    <title>Loose tokenised hit</title>
+    <summary>J PAS without hyphen; miniJPAS data.</summary>
+    <author><name>E. Author</name></author>
+    <arxiv:primary_category term="astro-ph.GA"/>
+    <category term="astro-ph.GA"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.09999v1</id>
+    <updated>2026-12-08T10:00:00Z</updated>
+    <published>2026-12-08T10:00:00Z</published>
+    <title>Only in comments field</title>
+    <summary>Galaxy clusters.</summary>
+    <author><name>F. Author</name></author>
+    <arxiv:comment>J-PAS collaboration paper</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.GA"/>
+    <category term="astro-ph.GA"/>
+  </entry>
+</feed>
