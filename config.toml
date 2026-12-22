@@ -23,4 +23,4 @@ backfill_on_first_run = true
 
 # Public URL of the GitHub Pages site (used in the RSS feed links).
 # Example: "https://yuvrajmuralichandran.github.io/arxiv-jpas-tracker/"
-site_url = ""
+site_url = "https://yuvrajmuralichandran.github.io/Paper-Hound/"
