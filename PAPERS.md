@@ -1,8 +1,8 @@
 # J-PAS papers on arXiv
 
-Keywords: `J-PAS` · fields: title, abstract · categories: astro-ph*
+Keywords: `J-PAS`, `JPAS` · fields: title, abstract · categories: astro-ph*
 
-78 papers · last updated 2026-12-22 11:39 UTC
+81 papers · last updated 2026-12-22 11:46 UTC
 
 
 ## December 2026
@@ -143,6 +143,12 @@ Keywords: `J-PAS` · fields: title, abstract · categories: astro-ph*
   A. del Pino, C. López-Sanjuan, A. Hernán-Caballero, H. Domínguez-Sánchez, R. von Marttens et al. (25 authors)  
   `2404.16567` · astro-ph.GA · submitted 2024-04-25 · A&A 691, A221 (2024) · [doi:10.1051/0004-6361/202450503](https://doi.org/10.1051/0004-6361/202450503)
 
+## January 2024
+
+- **[Multiwavelength exploration of Extreme Emission Line Galaxies detected in miniJPAS survey](https://arxiv.org/abs/2401.13816)**  
+  Iris Breda, Stergios Amarantidis, José M. Vilchez, Enrique Pérez-Montero, Carolina Kehrig et al. (27 authors)  
+  `2401.13816` · astro-ph.GA · submitted 2024-01-24
+
 ## December 2023
 
 - **[The miniJPAS survey: Optical detection of galaxy clusters with PZWav](https://arxiv.org/abs/2312.12197)**  
@@ -256,6 +262,9 @@ Keywords: `J-PAS` · fields: title, abstract · categories: astro-ph*
 
 ## August 2021
 
+- **[The miniJPAS Survey: A Study on Wavelength Dependence of the Photon Response Non-uniformity of the JPAS-{\\it Pathfinder} Camera](https://arxiv.org/abs/2108.05674)**  
+  Kai Xiao, Haibo Yuan, J. Varela, Hu Zhan, Jifeng Liu et al. (23 authors)  
+  `2108.05674` · astro-ph.IM · submitted 2021-08-12 · [doi:10.3847/1538-4365/ac1d43](https://doi.org/10.3847/1538-4365/ac1d43)
 - **[The miniJPAS survey: the photometric redshift catalogue](https://arxiv.org/abs/2108.03271)**  
   A. Hernán-Caballero, J. Varela, C. López-Sanjuan, D. Muniesa, T. Civera et al. (33 authors)  
   `2108.03271` · astro-ph.GA · submitted 2021-08-06 · A&A 654, A101 (2021) · [doi:10.1051/0004-6361/202141236](https://doi.org/10.1051/0004-6361/202141236)
@@ -400,6 +409,12 @@ Keywords: `J-PAS` · fields: title, abstract · categories: astro-ph*
 - **[JPCam: A 1.2Gpixel camera for the J-PAS survey](https://arxiv.org/abs/1301.4175)**  
   K. Taylor, A. Marin-Franch, R. Laporte, F. G. Santoro, L. Marrara et al. (25 authors)  
   `1301.4175` · astro-ph.IM · submitted 2013-01-17
+
+## December 2012
+
+- **[Cosmology with large redshift surveys](https://arxiv.org/abs/1212.1576)**  
+  Laerte Sodre  
+  `1212.1576` · astro-ph.CO · submitted 2012-12-07 · AIP Conf. Proc., 1471, 22-26 (2012) · [doi:10.1063/1.4756806](https://doi.org/10.1063/1.4756806)
 
 ## August 2011
 

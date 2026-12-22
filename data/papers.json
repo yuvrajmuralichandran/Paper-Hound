@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-22 11:39",
+ "last_run": "2026-12-22 11:46",
  "papers": {
   "1108.2657": {
    "abstract": "We show that a large-area imaging survey using narrow-band filters could detect quasars in sufficiently high number densities, and with more than sufficient accuracy in their photometric redshifts, to turn them into suitable tracers of large-scale structure. If a narrow-band optical survey can detect objects as faint as i=23, it could reach volumetric number densities as high as 10^{-4} h^3 Mpc^{-3} (comoving) at z~1.5 . Such a catalog would lead to precision measurements of the power spectrum up to z~3-4. We also show that it is possible to employ quasars to measure baryon acoustic oscillations at high redshifts, where the uncertainties from redshift distortions and nonlinearities are much smaller than at z<1. As a concrete example we study the future impact of J-PAS, which is a narrow-band imaging survey in the optical over 1/5 of the unobscured sky with 42 filters of ~100 A full-width at half-maximum. We show that J-PAS will be able to take advantage of the broad emission lines of quasars to deliver excellent photometric redshifts, σ_{z}~0.002(1+z), for millions of objects.",
@@ -30,6 +30,30 @@
    "title": "Measuring large-scale structure with quasars in narrow-band filter surveys",
    "updated": "2012-05-25T17:09:30Z",
    "version": "v2"
+  },
+  "1212.1576": {
+   "abstract": "Galaxy redshift surveys are a major tool to address the most challenging cosmological problems facing cosmology, like the nature of dark energy and properties dark matter. The same observations are useful for a much larger variety of scientific applications, from the study of small bodies in the solar system, to properties of tidal streams in the Milky Way halo, to galaxy formation and evolution. Here I briefly discuss what is a redshift survey and how it can be used to attack astrophysical and cosmological problems. I finish with a brief description of a new survey, the Javalambre Physics of the Accelerating Universe Astrophysical Survey (JPAS), which will use an innovative system of 56 filters to map ~8000 square degrees on the sky. JPAS photometric system, besides providing accurate photometric redshifts useful for cosmological parameter estimation, will deliver a low-resolution spectrum at each pixel on the sky, allowing for the first time an almost all-sky IFU science.",
+   "authors": [
+    "Laerte Sodre"
+   ],
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA",
+    "astro-ph.IM"
+   ],
+   "comment": "6 pages, 1 figure",
+   "doi": "10.1063/1.4756806",
+   "first_seen": "2012-12-07",
+   "id": "1212.1576",
+   "journal_ref": "AIP Conf. Proc., 1471, 22-26 (2012)",
+   "matched": [
+    "JPAS"
+   ],
+   "primary_category": "astro-ph.CO",
+   "published": "2012-12-07T10:31:35Z",
+   "title": "Cosmology with large redshift surveys",
+   "updated": "2012-12-07T10:31:35Z",
+   "version": "v1"
   },
   "1301.4175": {
    "abstract": "JPCam is a 14-CCD mosaic camera, using the new e2v 9k-by-9k 10microm-pixel 16-channel detectors, to be deployed on a dedicated 2.55m wide-field telescope at the OAJ (Observatorio Astrofisico de Javalambre) in Aragon, Spain. The camera is designed to perform a Baryon Acoustic Oscillations (BAO) survey of the northern sky. The J-PAS survey strategy will use 54 relatively narrow-band (~13.8nm) filters equi-spaced between 370 and 920nm plus 3 broad-band filters to achieve unprecedented photometric red-shift accuracies for faint galaxies over ~8000 square degrees of sky. The cryostat, detector mosaic and read electronics is being supplied by e2v under contract to J-PAS while the mechanical structure, housing the shutter and filter assembly, is being designed and constructed by a Brazilian consortium led by INPE (Instituto Nacional de Pesquisas Espaciais). Four sets of 14 filters are placed in the ambient environment, just above the dewar window but directly in line with the detectors, leading to a mosaic having ~10mm gaps between each CCD. The massive 500mm aperture shutter is expected to be supplied by the Argelander-Institut fur Astronomie, Bonn. We will present an overview of JPCam, from the filter configuration through to the CCD mosaic camera. A brief outline of the main J-PAS science projects will be included.",
@@ -1000,7 +1024,8 @@
    "id": "2007.01910",
    "journal_ref": "A&A 653, A31 (2021)",
    "matched": [
-    "J-PAS"
+    "J-PAS",
+    "JPAS"
    ],
    "primary_category": "astro-ph.CO",
    "published": "2020-07-03T18:56:17Z",
@@ -1390,12 +1415,57 @@
    "id": "2108.03271",
    "journal_ref": "A&A 654, A101 (2021)",
    "matched": [
-    "J-PAS"
+    "J-PAS",
+    "JPAS"
    ],
    "primary_category": "astro-ph.GA",
    "published": "2021-08-06T18:35:46Z",
    "title": "The miniJPAS survey: the photometric redshift catalogue",
    "updated": "2021-08-06T18:35:46Z",
+   "version": "v1"
+  },
+  "2108.05674": {
+   "abstract": "Understanding the origins of small-scale flats of CCDs and their wavelength-dependent variations plays an important role in high-precision photometric, astrometric, and shape measurements of astronomical objects. Based on the unique flat data of 47 narrow-band filters provided by JPAS-{\\it Pathfinder}, we analyze the variations of small-scale flats as a function of wavelength. We find moderate variations (from about $1.0\\%$ at 390 nm to $0.3\\%$ at 890 nm) of small-scale flats among different filters, increasing towards shorter wavelengths. Small-scale flats of two filters close in central wavelengths are strongly correlated. We then use a simple physical model to reproduce the observed variations to a precision of about $\\pm 0.14\\%$, by considering the variations of charge collection efficiencies, effective areas and thicknesses between CCD pixels. We find that the wavelength-dependent variations of small-scale flats of the JPAS-{\\it Pathfinder} camera originate from inhomogeneities of the quantum efficiency (particularly charge collection efficiency) as well as the effective area and thickness of CCD pixels. The former dominates the variations in short wavelengths while the latter two dominate at longer wavelengths. The effects on proper flat-fielding as well as on photometric/flux calibrations for photometric/slit-less spectroscopic surveys are discussed, particularly in blue filters/wavelengths. We also find that different model parameters are sensitive to flats of different wavelengths, depending on the relations between the electron absorption depth, the photon absorption length and the CCD thickness. In order to model the wavelength-dependent variations of small-scale flats, a small number (around ten) of small-scale flats with well-selected wavelengths are sufficient to reconstruct small-scale flats in other wavelengths.",
+   "authors": [
+    "Kai Xiao",
+    "Haibo Yuan",
+    "J. Varela",
+    "Hu Zhan",
+    "Jifeng Liu",
+    "D. Muniesa",
+    "A. Moreno",
+    "J. Cenarro",
+    "D. Cristóbal-Hornillos",
+    "A. Marín-Franch",
+    "M. Moles",
+    "H. Vázquez-Ramió",
+    "C. López-Sanjuan",
+    "J. Alcaniz",
+    "R. Dupke",
+    "C. M. de Oliveira",
+    "L. Sodré",
+    "A. Ederoclite",
+    "R. Abramo",
+    "N. Benitez",
+    "S. Carneiro",
+    "K. Taylor",
+    "S. Bonoli"
+   ],
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "comment": "14 pages, 18 figures, 2 tables. Accepted for publication in ApJS",
+   "doi": "10.3847/1538-4365/ac1d43",
+   "first_seen": "2021-08-12",
+   "id": "2108.05674",
+   "journal_ref": "",
+   "matched": [
+    "JPAS"
+   ],
+   "primary_category": "astro-ph.IM",
+   "published": "2021-08-12T11:37:55Z",
+   "title": "The miniJPAS Survey: A Study on Wavelength Dependence of the Photon Response Non-uniformity of the JPAS-{\\it Pathfinder} Camera",
+   "updated": "2021-08-12T11:37:55Z",
    "version": "v1"
   },
   "2111.01180": {
@@ -2227,7 +2297,8 @@
    "id": "2307.06412",
    "journal_ref": "A&A 678, A145 (2023)",
    "matched": [
-    "J-PAS"
+    "J-PAS",
+    "JPAS"
    ],
    "primary_category": "astro-ph.CO",
    "published": "2023-07-12T19:08:39Z",
@@ -2449,6 +2520,54 @@
    "published": "2023-12-19T14:34:23Z",
    "title": "The miniJPAS survey: Optical detection of galaxy clusters with PZWav",
    "updated": "2023-12-19T14:34:23Z",
+   "version": "v1"
+  },
+  "2401.13816": {
+   "abstract": "Extreme Emission Line Galaxies (EELGs) stand as remarkable objects due to their extremely metal poor environment and intense star formation. Considered as local analogues of high-redshift galaxies in the peak of their star-forming activity, they offer insights into conditions prevalent during the early Universe. Assessment of their stellar and gas properties is, therefore, of critical importance, which requires the assembly of a considerable sample, comprehending a broad redshift range. The Javalambre-Physics of the Accelerating Universe Astrophysical Survey (JPAS) plays a significant role in assembling such a sample, encompassing approximately 8000 deg2 and employing 54 narrow-band optical filters. The present work describes the development and subsequent application of the tools that will be employed in the forthcoming JPAS spectrophotometric data, allowing for the massive and automated characterization of EELGs that are expected to be identified. This fully automated pipeline (requiring only the object coordinates from users) constructs Spectral Energy Distributions (SEDs) by retrieving virtually all the available multi-wavelength photometric data archives, employs SED fitting tools and identifies optical emission lines. It was applied to the sample of extreme line emitters identified in the miniJPAS Survey, and its derived physical properties such as stellar mass and age, coupled with fundamental relations, mirror results obtained through spectral modeling of SDSS spectra. Thorough testing using galaxies with documented photometric measurements across different wavelengths confirmed the pipeline's accuracy, demonstrating its capability for automated analysis of sources with varying characteristics, spanning brightness, morphology, and redshifts. The modular nature of this pipeline facilitates any addition from the user.",
+   "authors": [
+    "Iris Breda",
+    "Stergios Amarantidis",
+    "José M. Vilchez",
+    "Enrique Pérez-Montero",
+    "Carolina Kehrig",
+    "Jorge Iglesias-Páramo",
+    "Antonio Arroyo-Polonio",
+    "Juan A. Fernández-Ontiveros",
+    "Rosa M. González Delgado",
+    "Luis A. Díaz-García",
+    "Raul Abramo",
+    "5 Jailson Alcaniz",
+    "Narciso Benítez",
+    "Silvia Bonoli",
+    "Javier A. Cenarro",
+    "David Cristóbal-Hornillos",
+    "Renato Dupke",
+    "Alessandro Ederoclite",
+    "Antonio Hernán-Caballero",
+    "Carlos López-Sanjuan",
+    "Antonio Marín-Franch",
+    "Claudia Mendes de Oliveira",
+    "Mariano Moles",
+    "Laerte Sodré",
+    "Keith Taylor",
+    "Jesús Varela",
+    "Héctor Vázquez-Ramió"
+   ],
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "comment": "15 pages, 9 Figures, accepted for publication in MNRAS",
+   "doi": "",
+   "first_seen": "2024-01-24",
+   "id": "2401.13816",
+   "journal_ref": "",
+   "matched": [
+    "JPAS"
+   ],
+   "primary_category": "astro-ph.GA",
+   "published": "2024-01-24T21:23:00Z",
+   "title": "Multiwavelength exploration of Extreme Emission Line Galaxies detected in miniJPAS survey",
+   "updated": "2024-01-24T21:23:00Z",
    "version": "v1"
   },
   "2404.16567": {
@@ -2822,7 +2941,8 @@
    "id": "2509.04371",
    "journal_ref": "A&A 703, L20 (2025)",
    "matched": [
-    "J-PAS"
+    "J-PAS",
+    "JPAS"
    ],
    "primary_category": "astro-ph.GA",
    "published": "2025-09-04T16:28:56Z",
